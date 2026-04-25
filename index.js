@@ -24,4 +24,4 @@ for (let config of accounts) {
 	client.doLogin();
 	clientArray.push(client);
 }
-console.log('Running ' + configsArray.length + ' bots.');
+console.log('Running ' + accounts.length + ' bots.');
